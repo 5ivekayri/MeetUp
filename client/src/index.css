@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-romantic bg-fixed bg-cover text-rose4 antialiased;
+}
+
+a {
+  @apply text-rose4 underline;
+}
+
+.glass {
+  @apply bg-white/40 backdrop-blur-xl border border-white/40 shadow-dreamy rounded-3xl;
+}
+
+.emoji {
+  @apply text-4xl drop-shadow-lg;
+}
